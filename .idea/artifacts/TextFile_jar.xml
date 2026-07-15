@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact name="TextFile:jar">
+    <output-path>$PROJECT_DIR$/out/</output-path>
+    <root id="root">
+      <element id="archive" name="TextFile.jar">
+        <element id="module-output" name="TextFile" />
+      </element>
+    </root>
+  </artifact>
+</component>
