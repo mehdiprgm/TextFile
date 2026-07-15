@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.zen.lib.file.count","l":"CountResult"},{"p":"com.zen.lib.file.diff","l":"DiffOperation"},{"p":"com.zen.lib.file.diff","l":"DiffType"},{"p":"com.zen.lib.file","l":"TextFile.ReadMethod"},{"p":"com.zen.lib.file","l":"TextFile"}];updateSearchResults();
